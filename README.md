@@ -36,8 +36,9 @@ Driven by deep interest in:
 
 | Stage | Module | Status |
 |-------|--------|--------|
-| 01 | Git / GitHub | Completed ✅|
-| 02 | Linux | 🔄 In Progress  |
+| 01 | Git / GitHub | Completed ✅ |
+| 02 | Linux | Completed ✅ |
+| 03 | **Computer Networks** | In Progress 🔄 |
 
 ---
 
