@@ -74,6 +74,8 @@ Driven by deep interest in:
 | [Post 26](Post-026.md) | Packages, Services and Files | 7th October 2026 - 18th October 2026  | [View](https://lnkd.in/p/dMgXuVCW) |
 | [Post 27](Post-027.md) | Accessing Remote Servers, Permissions, and Memory Info | 19th October 2026 - 25th October 2026  | [View](https://lnkd.in/p/dH8Qmei3) |
 | [Post 28](Post-028.md) | 100/100 | 26th October 2026 - 31st October 2026  | [View](https://lnkd.in/p/drAxHCna) |
+| [Post 29](Post-029.md) | Time for Computer Networks! | 1st November 2026 - 6th November 2026  | [View](https://lnkd.in/p/dh__5mYg) |
+
 
 ---
 
