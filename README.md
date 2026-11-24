@@ -76,6 +76,7 @@ Driven by deep interest in:
 | [Post 28](Post-028.md) | 100/100 | 26th October 2026 - 31st October 2026  | [View](https://lnkd.in/p/drAxHCna) |
 | [Post 29](Post-029.md) | Time for Computer Networks! | 1st November 2026 - 6th November 2026  | [View](https://lnkd.in/p/dh__5mYg) |
 | [Post 30](Post-030.md) | Festive Break | 7th November 2026 - 15th November 2026  | [View](https://lnkd.in/p/dQ9kS25t) |
+| [Post 31](Post-031.md) | Basics first | 16th November 2026 - 22nd November 2026  | [View](https://lnkd.in/p/dJpN3Gbx) |
 
 
 ---
