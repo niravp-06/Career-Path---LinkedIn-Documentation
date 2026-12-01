@@ -77,6 +77,7 @@ Driven by deep interest in:
 | [Post 29](Post-029.md) | Time for Computer Networks! | 1st November 2026 - 6th November 2026  | [View](https://lnkd.in/p/dh__5mYg) |
 | [Post 30](Post-030.md) | Festive Break | 7th November 2026 - 15th November 2026  | [View](https://lnkd.in/p/dQ9kS25t) |
 | [Post 31](Post-031.md) | Basics first | 16th November 2026 - 22nd November 2026  | [View](https://lnkd.in/p/dJpN3Gbx) |
+| [Post 32](Post-032.md) | Last university examination begins, so the last month of 2026 | 23rd November 2026 - 27th November 2026  | [View](https://lnkd.in/p/d5QY2UJB) |
 
 
 ---
