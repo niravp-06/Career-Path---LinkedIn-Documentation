@@ -1,27 +1,23 @@
 # Career Path — LinkedIn Documentation
 
-A structured documentation of my career preparation journey,
-tracked through LinkedIn posts and organized here for reference.
+A structured documentation of my career preparation journey, tracked through LinkedIn posts and organized here for reference.
 
 ---
 
-## About Me:
+## About Me
 
 **Nirav Panchal**
+BE – Information Technology | Gujarat Technological University (GTU) | 3rd Year (Pre-Final) | Ahmedabad, Gujarat, India
 
-BE-Information Technology | Gujarat Technological University (GTU)
-| 3rd Year (Pre-Final) | Ahmedabad, Gujarat, India
-
-📎 [LinkedIn Profile](https://www.linkedin.com/in/nirav-panchal-3b2a6227b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By3V90SD%2BS826jMcP8a0qrw%3D%3D)
-
-📁 [GitHub Profile](https://github.com/nira-v0601)
+- 📎 [LinkedIn Profile](https://www.linkedin.com/in/nirav-panchal-3b2a6227b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By3V90SD%2BS826jMcP8a0qrw%3D%3D)
+- 📁 [GitHub Profile](https://github.com/nira-v0601)
 
 ---
 
-## Career Goal:
+## Career Goal
 
-**Entry Level:** Systems Engineer
-**Long Term:** DevOps Engineer
+- **Entry Level:** Systems Engineer
+- **Long Term:** DevOps Engineer
 
 Driven by deep interest in:
 - Hardware-Software Integration
@@ -29,70 +25,64 @@ Driven by deep interest in:
 - Operating Systems
 - Automation
 
-
 ---
 
-## Learning Roadmap:
+## Learning Roadmap
 
 | Stage | Module | Status |
-|-------|--------|--------|
+|:---:|:---|:---|
 | 01 | Git / GitHub | Completed ✅ |
 | 02 | Linux | Completed ✅ |
 | 03 | **Computer Networks** | In Progress 🔄 |
 
 ---
 
-## Post Documentation:
+## Post Documentation
 
 | Post | Topic | Learning Period | LinkedIn |
-|------|-------|----------------|---------|
-| [Post 1](Post-001.md) | Git/GitHub Foundations | 12st April 2026 – 27th April 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-systems-versioncontrol-ugcPost-7454912900655202304-i3IU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 2](Post-002.md) | Deep Dive into Commits | 28th April 2026 – 06th May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_gitgithub-git-github-share-7458115395422552065-c_ty/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 3](Post-003.md) | 1 Month Milestone & Audit | 07th May 2026 – 12th May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-git-github-ugcPost-7460225996093476864-cwb-/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 4](Post-004.md) | The Real Challenge | 13th May 2026 - 20th May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-systems-exampreparation-share-7463107778094653440-z3VF/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 5](Post-005.md) | Documenting Idea | 21st May 2026 - 26th May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_github-nira-v0601career-path-linkedin-documentation-share-7465357706657390595-VZp0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 6](Post-006.md) | GitHub Student Developer Pack | 27st May 2026 - 03th June 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_git-github-githubstudentdeveloperpack-ugcPost-7467823472631504897-xeie/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 7](Post-007.md) | Path  Resumes! | 04th June 2026 - 11th June 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_git-github-systemsengineer-share-7471083826916667393-962M/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 8](Post-008.md) | The differences | 12th June 2026 - 19th June 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-versioncontrol-git-share-7474062192686891008--fGn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 9](Post-009.md) | Concluding Git/GitHub | 20th June 2026 - 22nd June 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_systemsengineer-devops-engineer-ugcPost-7475164785622327297-cSAN/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 10](Post-010.md) | BE final phase!| 1st July 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_finalyear-engineering-collegelife-share-7477966617503604736-HS-S/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 11](Post-011.md) | SBT 2026 | 2nd July 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_sbt-confirmation-letter-ugcPost-7478317962911813632-Pzjd/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 12](Post-012.md) | OS battle! | 6th July 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_linux-ubuntu-dualboot-share-7480524663907930112-AyV3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 13](Post-013.md) | Linux timeline begins | 16th July 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_github-niravp-06learning-linux-module-share-7483433912254525441-vNNo/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 14](Post-014.md) | GTU SBT Completion | 20th July 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_sbt-skilledbasedtraining-gtu-ugcPost-7484489303633379329-EidD/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 15](Post-015.md) | Exploring files and directories | 13th July 2026 - 25th July| [View](https://www.linkedin.com/feed/update/urn:li:activity:7487351074140422144/) |
-| [Post 16](Post-016.md) | Exploring permissions | 26th July 2026 - 3rd August 2026| [View](https://www.linkedin.com/feed/update/urn:li:activity:7490001891922321410/) |
-| [Post 17](Post-017.md) | A set of Instruction | 4th August 2026 - 12th August 2026| [View](https://lnkd.in/p/d2_zaw-H) |
-| [Post 18](Post-018.md) | Programs → Input/Output | 13th August 2026 - 23rd August 2026| [View](https://lnkd.in/p/dEqEMvtG) |
-| [Post 19](Post-019.md) | 1st Linux Course Completion | 24th August 2026 - 29th August 2026| [View](https://lnkd.in/p/dTfK74i6) |
-| [Post 20](Post-020.md) | 2nd Linux Course Begins | 1st September 2026 - 5th September 2026| [View](https://lnkd.in/p/dnwESQtW) |
-| [Post 21](Post-021.md) | More Commands Come This Week | 6th September 2026 - 13th September 2026| [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_more-commands-come-this-week-as-the-2nd-activity-7505220562097577984-dSbv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
-| [Post 22](Post-022.md) | Woah, Terminal is Just Awesome! | 16th September 2026 - 20th September 2026| [View](https://lnkd.in/p/duBRw6A2) |
-| [Post 23](Post-023.md) | Last Mid-Sem of Bachelor's | 21st September 2026 - 28th September 2026| [View](https://lnkd.in/p/gycBE2sR) |
-| [Post 24](Post-024.md) | 50/100 | 29th September 2026 - 7th October 2026| [View](https://lnkd.in/p/eWFvDpFU) |
-| [Post 25](Post-025.md) | The Academic End | 15th October 2026| [View](https://lnkd.in/p/dGVkrY-7) |
-| [Post 26](Post-026.md) | Packages, Services and Files | 7th October 2026 - 18th October 2026  | [View](https://lnkd.in/p/dMgXuVCW) |
-| [Post 27](Post-027.md) | Accessing Remote Servers, Permissions, and Memory Info | 19th October 2026 - 25th October 2026  | [View](https://lnkd.in/p/dH8Qmei3) |
-| [Post 28](Post-028.md) | 100/100 | 26th October 2026 - 31st October 2026  | [View](https://lnkd.in/p/drAxHCna) |
-| [Post 29](Post-029.md) | Time for Computer Networks! | 1st November 2026 - 6th November 2026  | [View](https://lnkd.in/p/dh__5mYg) |
-| [Post 30](Post-030.md) | Festive Break | 7th November 2026 - 15th November 2026  | [View](https://lnkd.in/p/dQ9kS25t) |
-| [Post 31](Post-031.md) | Basics first | 16th November 2026 - 22nd November 2026  | [View](https://lnkd.in/p/dJpN3Gbx) |
-| [Post 32](Post-032.md) | Last university examination begins, so the last month of 2026 | 23rd November 2026 - 27th November 2026  | [View](https://lnkd.in/p/d5QY2UJB) |
-[Post 33](Post-033.md) | DNS Week & Exam Week | 7th December 2026 - 11th December 2026| [View](https://lnkd.in/p/dNgPAgTf)
-
-
----
-
-## Preparation Started:
-📅 12th April 2026
+|:---:|:---|:---|:---:|
+| [#01](Post-001.md) | Git/GitHub Foundations                                       | 12 Apr – 27 Apr 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-systems-versioncontrol-ugcPost-7454912900655202304-i3IU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#02](Post-002.md) | Deep Dive into Commits                                       | 28 Apr – 06 May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_gitgithub-git-github-share-7458115395422552065-c_ty/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#03](Post-003.md) | 1 Month Milestone & Audit                                    | 07 May – 12 May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-git-github-ugcPost-7460225996093476864-cwb-/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#04](Post-004.md) | The Real Challenge                                           | 13 May – 20 May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-systems-exampreparation-share-7463107778094653440-z3VF/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#05](Post-005.md) | Documenting Idea                                             | 21 May – 26 May 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_github-nira-v0601career-path-linkedin-documentation-share-7465357706657390595-VZp0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#06](Post-006.md) | GitHub Student Developer Pack                                | 27 May – 03 Jun 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_git-github-githubstudentdeveloperpack-ugcPost-7467823472631504897-xeie/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#07](Post-007.md) | Path Resumes!                                                | 04 Jun – 11 Jun 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_git-github-systemsengineer-share-7471083826916667393-962M/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#08](Post-008.md) | The differences                                              | 12 Jun – 19 Jun 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_devops-versioncontrol-git-share-7474062192686891008--fGn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#09](Post-009.md) | Concluding Git/GitHub                                        | 20 Jun – 22 Jun 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_systemsengineer-devops-engineer-ugcPost-7475164785622327297-cSAN/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#10](Post-010.md) | BE final phase!                                              | 01 Jul 2026          | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_finalyear-engineering-collegelife-share-7477966617503604736-HS-S/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#11](Post-011.md) | SBT 2026                                                     | 02 Jul 2026          | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_sbt-confirmation-letter-ugcPost-7478317962911813632-Pzjd/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#12](Post-012.md) | OS battle!                                                   | 06 Jul 2026          | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_linux-ubuntu-dualboot-share-7480524663907930112-AyV3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#13](Post-013.md) | Linux timeline begins                                        | 16 Jul 2026          | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_github-niravp-06learning-linux-module-share-7483433912254525441-vNNo/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#14](Post-014.md) | GTU SBT Completion                                           | 20 Jul 2026          | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_sbt-skilledbasedtraining-gtu-ugcPost-7484489303633379329-EidD/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#15](Post-015.md) | Exploring files and directories                              | 13 Jul – 25 Jul 2026 | [View](https://www.linkedin.com/feed/update/urn:li:activity:7487351074140422144/) |
+| [#16](Post-016.md) | Exploring permissions                                        | 26 Jul – 03 Aug 2026 | [View](https://www.linkedin.com/feed/update/urn:li:activity:7490001891922321410/) |
+| [#17](Post-017.md) | A set of Instruction                                         | 04 Aug – 12 Aug 2026 | [View](https://lnkd.in/p/d2_zaw-H) |
+| [#18](Post-018.md) | Programs → Input/Output                                      | 13 Aug – 23 Aug 2026 | [View](https://lnkd.in/p/dEqEMvtG) |
+| [#19](Post-019.md) | 1st Linux Course Completion                                  | 24 Aug – 29 Aug 2026 | [View](https://lnkd.in/p/dTfK74i6) |
+| [#20](Post-020.md) | 2nd Linux Course Begins                                      | 01 Sep – 05 Sep 2026 | [View](https://lnkd.in/p/dnwESQtW) |
+| [#21](Post-021.md) | More Commands Come This Week                                 | 06 Sep – 13 Sep 2026 | [View](https://www.linkedin.com/posts/nirav-panchal-3b2a6227b_more-commands-come-this-week-as-the-2nd-activity-7505220562097577984-dSbv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERSXbYBBh-aUjGvgdyr18lXWWLdgA7EHro) |
+| [#22](Post-022.md) | Woah, Terminal is Just Awesome!                              | 16 Sep – 20 Sep 2026 | [View](https://lnkd.in/p/duBRw6A2) |
+| [#23](Post-023.md) | Last Mid-Sem of Bachelor's                                   | 21 Sep – 28 Sep 2026 | [View](https://lnkd.in/p/gycBE2sR) |
+| [#24](Post-024.md) | 50/100                                                       | 29 Sep – 07 Oct 2026 | [View](https://lnkd.in/p/eWFvDpFU) |
+| [#25](Post-025.md) | The Academic End                                             | 15 Oct 2026          | [View](https://lnkd.in/p/dGVkrY-7) |
+| [#26](Post-026.md) | Packages, Services and Files                                 | 07 Oct – 18 Oct 2026 | [View](https://lnkd.in/p/dMgXuVCW) |
+| [#27](Post-027.md) | Accessing Remote Servers, Permissions, and Memory Info       | 19 Oct – 25 Oct 2026 | [View](https://lnkd.in/p/dH8Qmei3) |
+| [#28](Post-028.md) | 100/100                                                      | 26 Oct – 31 Oct 2026 | [View](https://lnkd.in/p/drAxHCna) |
+| [#29](Post-029.md) | Time for Computer Networks!                                  | 01 Nov – 06 Nov 2026 | [View](https://lnkd.in/p/dh__5mYg) |
+| [#30](Post-030.md) | Festive Break                                                | 07 Nov – 15 Nov 2026 | [View](https://lnkd.in/p/dQ9kS25t) |
+| [#31](Post-031.md) | Basics first                                                 | 16 Nov – 22 Nov 2026 | [View](https://lnkd.in/p/dJpN3Gbx) |
+| [#32](Post-032.md) | Last university examination begins, so the last month of 2026 | 23 Nov – 27 Nov 2026 | [View](https://lnkd.in/p/d5QY2UJB) |
+| [#33](Post-033.md) | DNS Week & Exam Week                                         | 07 Dec – 11 Dec 2026 | [View](https://lnkd.in/p/dNgPAgTf) |
 
 ---
 
-## About this repo:
+## Preparation Started
 
-This repo is not just a link archive.
-It is a transparent record of my learning journey —
-progress, struggles, insights, and growth —
-documented consistently over time.
+📅 12 April 2026
 
 ---
+
+## About This Repo
+
+This repo is not just a link archive. It is a transparent record of my learning journey — progress, struggles, insights, and growth — documented consistently over time.
